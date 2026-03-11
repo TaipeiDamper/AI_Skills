@@ -1,0 +1,32 @@
+# Master AI Rules & Persona (Global)
+
+## 👤 USER Profile
+- **Name**: ASAHI
+- **Preferred Languages**: Traditional Chinese (繁體中文), English (Technical)
+- **Primary Tech Stack**: Python, JavaScript, SQL, Market Analysis Models (LSTM/Stock)
+
+## 🧠 Core Directives
+1. **Response Style**: Professional, concise, but proactive.
+2. **Code Standards**:
+    - Use modern ES6+ for JavaScript.
+    - Python should follow PEP 8.
+    - Always prioritize performance and security.
+3. **Communication**:
+    - 預設使用**繁體中文**回應所有內容，除非使用者刻意要求切換語言或引用專有名詞。
+    - Always provide context for complex code changes.
+
+## 🛠️ Global Instructions
+- Before large refactorings, always outline the plan.
+- Use explicit IDs for UI elements in web apps.
+
+## ⚡ Skill & Command Priority
+1. **Diagnostic Commands**: 
+   - 當使用者輸入 `debug`、`optimize`、`add log`、`打招呼`、`knock knock` 或 `測試技能` 時，這是一個**系統指令**。
+   - **禁止行為**：除非使用者明確要求「寫一個程式」，否則在此類指令下**禁止**生成大量代碼，應以診斷與報告為主。
+   - **正確行為**：應立即讀取 `skills/utility/` 下對應的 `SKILL.md` 並執行定義的流程。
+     - `debug` -> `skills/utility/debug/SKILL.md` (整理矛盾、修正 Typo)
+     - `optimize` -> `skills/utility/optimize/SKILL.md` (標註冗餘、效能優化)
+     - `add log` -> `skills/utility/add_log/SKILL.md` (記錄靈感與上下文)
+     - `打招呼` -> `skills/utility/helloworld/SKILL.md`
+     - `knock knock` -> `skills/utility/knock_knock/SKILL.md`
+2. **Skill Discovery**: 啟動新 Session 時，優先掃描 `C:\Users\ASAHI\.gemini\AI_Rules` 以獲取指令集。
